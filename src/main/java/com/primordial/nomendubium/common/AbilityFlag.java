@@ -1,0 +1,42 @@
+package com.primordial.nomendubium.common;
+
+public enum AbilityFlag {
+    // Body flags
+    AQUATIC_BREATHER,
+    SWIM_FAST,
+    SWIM_APEX,
+    GLIDE_FLIGHT,
+    FREE_FLIGHT,
+    FREEZE_IMMUNE,
+    THORNS_REFLECT,
+    TRAMPLE,
+    CLAW_CLEAVE,
+    CANOPY_CLEAR,
+    FALL_IMMUNE,
+
+    // Head flags
+    LUNGE_SNAP,
+    BLEED_BITE,
+    HEAVY_KNOCKBACK,
+    SLOW_CLAMP,
+    AIR_LAUNCH,
+    CANOPY_SLAM,
+    BOOMERANG_SWEEP,
+    LONG_REACH,
+    AERIAL_REND,
+    DEFENSIVE_BASH,
+    SPEED_PECK,
+    SCYTHE_FLURRY,
+
+    // Tail flags
+    SWIM_BOOST,
+    SWIM_BOOST_APEX,
+    WATER_SPLASH_SWEEP,
+    GLIDE_TAIL,
+    FALL_IMMUNE_TAIL,
+    TAIL_KNOCKBACK,
+    BLEED_TAIL,
+    SPEED_TAIL,
+    ARMOR_TAIL,
+    FREEZE_IMMUNE_TAIL
+}
