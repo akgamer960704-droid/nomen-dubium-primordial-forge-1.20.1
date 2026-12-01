@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "nd_primordial:item/haasts_eagle_tail_fossil"
+  }
+}
